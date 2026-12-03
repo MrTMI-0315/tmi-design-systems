@@ -1,0 +1,71 @@
+/* HS Sky Sticker — design tokens
+   출처: source/reference.png (하늘 배경 + 손그림 스티커 + 버블 "HS")
+   색 값은 참조 이미지에서 픽셀을 뽑아 정한 값입니다(DESIGN.md 1절). */
+
+@font-face {
+  font-family: "Bagel Fat One";
+  src: url("fonts/BagelFatOne-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  /* 바탕: 빛바랜 하늘 */
+  --sky-700: #3F5578;   /* 짙은 하늘. 흰 글자 바탕으로 쓸 때만 */
+  --sky-500: #6D85AC;   /* 기본 하늘 */
+  --sky-300: #9BA2B3;   /* 안개 낀 하늘(아래쪽) */
+  --cloud:   #D5E0DB;   /* 구름 하이라이트 */
+  --paper:   #FFFFFF;   /* 글자 속, 하이라이트 */
+
+  /* 잉크: 모든 외곽선과 본문 글자 */
+  --ink:      #1F211C;  /* 스티커 선(약간 올리브 기가 도는 검정) */
+  --ink-pure: #06090E;  /* 제목 외곽선·그림자 */
+
+  /* 스티커 색: 채움(fill)과 테두리(rim)에 같은 색을 씀 */
+  --lavender: #8D7FB7;
+  --rose:     #C48590;
+  --blue:     #91B1D7;
+  --mint:     #9AD89A;
+  --butter:   #E6EDA9;
+  --dust:     #A99E9E;  /* 바랜 스티커(뒤쪽, 반투명) */
+
+  /* 글꼴 */
+  --font-display: "Bagel Fat One", "Pretendard", system-ui, sans-serif;
+  --font-body: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+
+  /* 글자 크기(16:9, 1280×720 기준) */
+  --fs-hero: 160px;   /* "HS" 같은 로고형 제목 */
+  --fs-h1: 64px;
+  --fs-h2: 40px;
+  --fs-h3: 28px;
+  --fs-body: 20px;
+  --fs-small: 15px;   /* 최소 크기 */
+  --lh-tight: 1.0;
+  --lh-body: 1.55;
+
+  /* 제목 외곽선과 그림자: 글자 높이에 비례 */
+  --title-stroke: 0.09em;     /* 검은 외곽선 두께(hero) */
+  --title-stroke-sm: 0.06em;  /* h1·h2: 한글 획 속이 막히지 않게 얇게 */
+  --title-shadow-x: 0.03em;   /* 아래·오른쪽으로 밀린 검은 그림자 */
+  --title-shadow-y: 0.05em;
+
+  /* 스티커 */
+  --sticker-ink: 7px;       /* 안쪽 손그림 선 */
+  --sticker-rim: 12px;      /* 바깥 다이컷 테두리(채움색) */
+  --sticker-tilt-min: -14deg;
+  --sticker-tilt-max: 14deg;
+  --radius-squircle: 26%;   /* 둥근 사각 스티커 */
+  --radius-card: 28px;
+  --radius-chip: 999px;
+
+  /* 간격: 8px 단위 */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+  --space-8: 64px;
+
+  /* 질감 */
+  --grain-opacity: 0.18;    /* 화면 전체에 얹는 필름 입자 */
+  --haze: linear-gradient(180deg, var(--sky-500) 0%, var(--sky-500) 55%, var(--sky-300) 100%);
+}

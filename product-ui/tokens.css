@@ -1,0 +1,78 @@
+@font-face {
+  font-family: "Pretendard Variable";
+  src: url("./fonts/PretendardVariable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 45 920;
+  font-display: swap;
+}
+
+:root {
+  /* 색: 이미지에서 눈으로 읽은 값(적용 기준). 대비 4.5:1 미만은 조정함 */
+  --color-primary: #0F4FD9;
+  --color-primary-hover: #3C6FE6;
+  --color-primary-pressed: #0838A8;
+  --color-primary-soft: #DCE6FB;
+  --color-surface: #FFFFFF;
+  --color-background: #F1F1EF;
+  --color-text: #111214;
+  --color-text-secondary: #4B4D53;
+  --color-border-strong: #878A90; /* 조정함: #9A9CA1 -> 입력창 선 3:1 확보 */
+  --color-border: #D6D8DC;
+  --color-disabled: #C4C6CA;
+  --color-focus-halo: #9DB7F5;
+  --color-chip-selected: #6B6E73;
+
+  --color-success-bg: #E4F2E6;
+  --color-success-line: #86BF91;
+  --color-success-icon: #2A7336; /* 조정함: #2E7D3A */
+  --color-info-bg: #E6EDFB;
+  --color-info-line: #86A6EA;
+  --color-info-icon: #1F56D6;
+  --color-warning-bg: #F8EFD9;
+  --color-warning-line: #D9B865;
+  --color-warning-icon: #8A5F00; /* 조정함: #9A6B00 */
+  --color-error-bg: #F9E4E4;
+  --color-error-line: #E39A9A;
+  --color-error-icon: #C62828;
+
+  --font-sans: "Pretendard Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --text-display: 48px;
+  --text-h1: 32px;
+  --text-h2: 24px;
+  --text-subtitle: 18px;
+  --text-body1: 16px;
+  --text-body2: 14px;
+  --text-caption: 12px;
+  --text-button: 14px;
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-display: 800;
+  --leading-body: 1.5;
+
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 50%;
+  --radius-pill: 999px; /* 가로로 긴 칩 */
+
+  --elevation-0: none;
+  --elevation-1: 0 1px 2px rgb(17 18 20 / 10%), 0 1px 3px rgb(17 18 20 / 6%);
+  --elevation-2: 0 4px 12px rgb(17 18 20 / 10%), 0 2px 4px rgb(17 18 20 / 6%);
+  --elevation-3: 0 8px 24px rgb(15 79 217 / 20%), 0 2px 6px rgb(15 79 217 / 12%);
+
+  --control-min-height: 44px;
+  --focus-ring: 0 0 0 2px var(--color-primary), 0 0 0 5px var(--color-focus-halo);
+  --layout-max-width: 1200px;
+  --layout-columns: 12;
+  --layout-gap: var(--space-24);
+  --section-gap: var(--space-48);
+  --grid-line: rgb(17 18 20 / 5%);
+}

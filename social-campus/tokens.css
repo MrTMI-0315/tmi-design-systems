@@ -1,0 +1,46 @@
+/* 사회적기업 스타일 토큰 (DESIGN.md 참고). 색은 SVI 사례집 사진에서 흰색 보정 후 뽑은 근사값 */
+@font-face { font-family: 'Pretendard'; font-weight: 400; src: url('fonts/Pretendard-Regular.ttf'); }
+@font-face { font-family: 'Pretendard'; font-weight: 600; src: url('fonts/Pretendard-SemiBold.ttf'); }
+@font-face { font-family: 'Pretendard'; font-weight: 700; src: url('fonts/Pretendard-Bold.ttf'); }
+@font-face { font-family: 'Pretendard'; font-weight: 900; src: url('fonts/Pretendard-Black.ttf'); }
+
+:root {
+  /* 색: 주색 · 보조색 · 바탕 · 강조 */
+  --c-forest:   #1E6334;  /* 주색. 표머리, 번호 원, 제목 띠. 흰 글자 7.3:1 */
+  --c-leaf:     #557D2A;  /* 보조 녹. 제목 글자, 절 칩. 흰 글자 4.8:1 */
+  --c-sprout:   #6A9A35;  /* 연두. 선·화살표·장식만(글자 면 금지) */
+  --c-sage:     #E3EAD8;  /* 연녹 바탕. 카드, 해시태그 칩, 표 왼칸 */
+  --c-sage-2:   #F1F5EA;  /* 더 옅은 연녹. 표 줄무늬 */
+  --c-cream:    #F3E9DA;  /* 크림. 말상자(붙여넣을 요청문) */
+  --c-orange:   #C2652E;  /* 강조 면(합계 띠, 화살표). 흰 글자는 24pt 굵게 이상만 */
+  --c-orange-d: #A9531F;  /* 강조 글자, 합계 행 면. 흰 글자 5.3:1 */
+  --c-gold:     #D29E24;  /* 시연 표시 면. 글자는 ink만(6.2:1) */
+  --c-paper:    #FBFBF8;  /* 슬라이드 바탕 */
+  --c-white:    #FFFFFF;
+  --c-ink:      #222823;  /* 본문 글자 14.5:1 */
+  --c-muted:    #5B635C;  /* 보조 글자 6.0:1 */
+  --c-line:     #C9D3BF;  /* 표 가로줄, 구분선 */
+
+  /* 글꼴: 둥근 제목체 대신 Pretendard 굵기로 위계 */
+  --font: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --fw-body: 400; --fw-semi: 600; --fw-bold: 700; --fw-black: 900;
+
+  /* 글자 크기(투사 기준, 하한 15pt) */
+  --fs-display: 46pt;  /* 표지·장 구분 제목 */
+  --fs-title:   30pt;  /* 슬라이드 제목 */
+  --fs-h:       24pt;  /* 카드 제목, 큰 숫자 라벨 */
+  --fs-body:    21pt;  /* 본문 */
+  --fs-small:   18pt;  /* 표 칸, 요청문, 칩 */
+  --fs-min:     15pt;  /* 쪽 번호, 캡션, 강사 메모(이보다 작게 쓰지 않음) */
+  --fs-num:     54pt;  /* 큰 숫자 */
+  --lh: 1.45;
+
+  /* 판형과 여백: 16:9, 1280×720px = 13.333in×7.5in */
+  --slide-w: 1280px; --slide-h: 720px;
+  --pad-x: 64px; --pad-top: 44px; --pad-bottom: 52px;
+  --gap: 24px; --gap-s: 12px;
+  --radius-card: 28px;  /* 미션·비전 둥근 카드 */
+  --radius-box: 18px;   /* 말상자, 사진 틀 */
+  --radius-pill: 999px; /* 칩, 절 제목 */
+  --note-h: 230px;      /* 강사용 PDF의 메모 띠 높이 */
+}
